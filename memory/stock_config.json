@@ -1,0 +1,10 @@
+{
+  "stock": {
+    "code": "603636",
+    "name": "南威软件",
+    "threshold_percent": 3.0,
+    "enabled": true
+  },
+  "created": "2025-03-14",
+  "user": "马哥"
+}

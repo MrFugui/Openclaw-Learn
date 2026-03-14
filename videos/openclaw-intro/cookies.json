@@ -1,0 +1,16 @@
+{
+  "cookie_info": {
+    "cookies": [
+      {
+        "name": "SESSDATA",
+        "value": "f238f816%2C1789038776%2C948c7%2A32CjC-QCNDaAR4evu7YYpWyB7dywiPgkCMap-hy14C_U5stdKQj3ezs82VbkEU9fS0RfMSVlVSUXYwU0Q0SE1qNDRqZ2FnMjc3TjVLRDVtQlN1dHNiYlcyVWxiQ3o5TWU1ekFnQVI0YUd4TkZhb0JCQ0lSOXpTSkFUTW9jYVJxNjNENGFMbS1qcmFnIIEC",
+        "domain": ".bilibili.com"
+      },
+      {
+        "name": "bili_jct",
+        "value": "22481f970efc529434b6a428d21bea61",
+        "domain": ".bilibili.com"
+      }
+    ]
+  }
+}

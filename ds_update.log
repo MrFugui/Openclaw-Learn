@@ -1,0 +1,26 @@
+2026-03-14 19:04:38,087 __init__.py[line:13](Pid:5975 Tname:MainThread) ERROR Uncaught exception:
+Traceback (most recent call last):
+  File "/usr/local/bin/biliup", line 8, in <module>
+    sys.exit(arg_parser())
+             ^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/biliup/__main__.py", line 21, in arg_parser
+    asyncio.run(main())
+  File "/usr/lib/python3.11/asyncio/runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.11/asyncio/base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/dist-packages/biliup/__main__.py", line 33, in main
+    await loop.run_in_executor(None, stream_gears.main_loop)
+  File "/usr/lib/python3.11/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: [1mUnknown Error[22m
+├╴at [3m/home/runner/work/biliup/biliup/crates/biliup-cli/src/uploader.rs:87:10[23m
+│
+╰─▶ [1mIO error: not a terminal[22m
+    ╰╴at [3m/home/runner/work/biliup/biliup/crates/biliup-cli/src/uploader.rs:87:10[23m

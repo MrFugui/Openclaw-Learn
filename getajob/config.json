@@ -1,0 +1,14 @@
+{
+  "target_roles": ["Java 开发工程师", "后端开发", "Java 后端工程师"],
+  "industries": ["不限"],
+  "location": "深圳",
+  "remote_preference": "不限",
+  "salary_range": "19-25K",
+  "dream_companies": [],
+  "job_boards": ["Boss直聘", "拉勾", "猎聘", "智联招聘"],
+  "created_at": "2026-03-14",
+  "user_profile": {
+    "skills": ["Java", "Spring Boot", "MySQL", "Redis", "微服务"],
+    "experience_years": "待补充"
+  }
+}
